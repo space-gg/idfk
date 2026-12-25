@@ -1,7 +1,7 @@
 package com.paintedvoid.client;
 
 import com.paintedvoid.PaintKeys;
-import net.minecraft.util.Identifier;
+import net.minecraft.resources.Identifier;
 
 import java.util.ArrayList;
 import java.util.List;

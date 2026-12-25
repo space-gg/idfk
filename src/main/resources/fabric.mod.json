@@ -9,7 +9,8 @@
   "icon": "assets/paintedvoid/icon.png",
   "environment": "*",
   "entrypoints": {
-    "main": ["com.paintedvoid.PaintedVoid"]
+    "main": ["com.paintedvoid.PaintedVoid"],
+    "client": ["com.paintedvoid.client.PaintedVoidClient"]
   },
   "depends": {
     "fabricloader": ">=0.20.1",

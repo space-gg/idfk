@@ -9,9 +9,11 @@ base { archivesName = project.archives_base_name }
 repositories {}
 
 loom {
+    splitEnvironmentSourceSets()
     mods {
         "paintedvoid" {
             sourceSet sourceSets.main
+            sourceSet sourceSets.client
         }
     }
 }
@@ -34,3 +36,6 @@ java {
     targetCompatibility = JavaVersion.VERSION_25
 }
 
+
+// Client files ported to 26.4 so far. The rest are still 1.21.5 code and are left out.
+sourceSets.client.java.include '**/PaintedVoidClient.java', '**/PaintScreen.java', '**/ShapeModel.java'
