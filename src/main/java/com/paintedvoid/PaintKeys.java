@@ -49,7 +49,7 @@ public final class PaintKeys {
      * onto their real shape. Their painting is a whole 64x64 texture laid out the way the game's model uses it.
      */
     public static boolean isShapeKey(Identifier key) {
-        return isArmorKey(key) || SHIELD.equals(key) || isBedKey(key);
+        return isArmorKey(key) || SHIELD.equals(key);
     }
 
     /** Beds are painted on their real shape (mattress, pillow end and legs), not as a cube. */
