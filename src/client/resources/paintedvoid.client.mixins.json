@@ -1,0 +1,25 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.paintedvoid.client.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "client": [
+    "AtlasLoaderMixin",
+    "BasicItemModelMixin",
+    "BedBlockEntityRendererMixin",
+    "BlockEntityRenderDispatcherMixin",
+    "BlockRenderManagerMixin",
+    "DrawContextAccessor",
+    "EquipmentRendererMixin",
+    "PaintFlagBlockMixin",
+    "PaintFlagItemMixin",
+    "RenderLayersMixin",
+    "RenderPipelineAccessor",
+    "ShieldModelRendererMixin",
+    "SpriteAtlasTextureMixin",
+    "SpriteContentsAccessor"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}
