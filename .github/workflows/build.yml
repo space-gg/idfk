@@ -15,3 +15,8 @@ jobs:
         with:
           name: jar
           path: build/libs/
+      - run: bash dump-api.sh
+      - uses: actions/upload-artifact@v4
+        with:
+          name: api
+          path: api.tar.gz
